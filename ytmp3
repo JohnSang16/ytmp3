@@ -1,0 +1,6 @@
+#!/bin/zsh
+# usage: ytmp3 <url> [folder]   (folder defaults to ~/Downloads)
+[[ -z "$1" ]] && { echo "usage: ytmp3 <url> [folder]"; exit 1; }
+dir="${2:-$HOME/Downloads}"
+mkdir -p "$dir"
+yt-dlp -x --audio-format mp3 --audio-quality 0 --no-playlist -o "$dir/%(title)s.%(ext)s" "$1" && open "$dir"
