@@ -1,6 +1,6 @@
 ---
 name: ytmp3
-description: Download a YouTube video (by URL or song name) as an MP3 to ~/Downloads or a folder the user names, then reveal it in Finder. Use when the user asks to download a YouTube video, song, or audio as mp3.
+description: Download a YouTube video (by URL or song name) as an MP3 to ~/Downloads or a folder the user names, then reveal it in Finder. Use when the user says "mp3 it", or asks to download a YouTube video, song, or audio as mp3.
 ---
 
 1. If `ytmp3` is not on PATH, install it: `brew install yt-dlp ffmpeg && curl -fsSL https://raw.githubusercontent.com/JohnSang16/ytmp3/main/ytmp3 -o "$(brew --prefix)/bin/ytmp3" && chmod +x "$(brew --prefix)/bin/ytmp3"`
